@@ -1,4 +1,7 @@
 [
   { "icao": "ZGSZ", "ident": "15/33", "freq": [127.45] },
-  { "icao": "ZGSZ", "ident": "16L/34R", "freq": [127.45] }
+  { "icao": "ZGSZ", "ident": "16L/34R", "freq": [127.45] },
+  { "icao": "ZUTF", "ident": "01/19", "freq": [127.075] },
+  { "icao": "ZUTF", "ident": "02/20", "freq": [127.075] },
+  { "icao": "ZUTF", "ident": "11", "freq": [127.075] }
 ]
