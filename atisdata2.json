@@ -1,1 +1,4 @@
-
+[
+  { "icao": "ZGSZ", "ident": "15/33", "freq": [127.45] },
+  { "icao": "ZGSZ", "ident": "16L/34R", "freq": [127.45] }
+]
